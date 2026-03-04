@@ -1,0 +1,6 @@
+@InvoiceManager.Api_HostAddress = http://localhost:5036
+
+GET {{InvoiceManager.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
